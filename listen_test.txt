@@ -1,0 +1,8 @@
+--- Listen test start ---
+PORT env: 3000
+✅ app.listen SUCCESS - server is running on 3000
+Closing test server...
+❌ app.listen ERROR: listen EADDRINUSE: address already in use :::3000
+Code: EADDRINUSE
+Server closed.
+Timeout reached - exiting

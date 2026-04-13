@@ -1,0 +1,26 @@
+=== START ===
+✅ express OK
+✅ cors OK
+✅ dotenv OK
+✅ @google/generative-ai OK
+✅ axios OK
+✅ routes/drug OK
+✅ routes/papers OK
+✅ routes/books OK
+✅ routes/jobs OK
+--- Loading server.js ---
+✅ server.js loaded OK
+=== END ===
+=== START ===
+✅ express OK
+✅ cors OK
+✅ dotenv OK
+✅ @google/generative-ai OK
+✅ axios OK
+✅ routes/drug OK
+✅ routes/papers OK
+✅ routes/books OK
+✅ routes/jobs OK
+--- Loading server.js ---
+✅ server.js loaded OK
+=== END ===

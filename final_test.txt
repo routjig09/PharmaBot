@@ -1,0 +1,2 @@
+STATUS: 200
+BODY: {"reply":"Hello! I'm **Capsy**, your dedicated AI study buddy for all things pharmacy. 💊\n\nI’m here to help you navigate the challenges of pharmacy school—whether you're tackling pharmacology, mastering medicinal chemistry, practicing pharmaceutical calculations, or prepping for your board exams (like the NAPLEX, PEBC, or GPhC).\n\nHow can I help you dispense with the confusion today? Are you working on a specific drug class, a clinical case, or perhaps some tricky pharmacokinetics?","intent":"general"}

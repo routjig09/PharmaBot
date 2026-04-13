@@ -1,0 +1,6 @@
+
+--- STARTING SERVER AT 2026-04-08T18:04:11.230Z ---
+[STDOUT] ◇ injected env (4) from .env // tip: ⌘ override existing { override: true }
+[STDOUT] ✨ Gemini SDK initialized (gemini-2.0-flash)
+[STDOUT] ✅ Capsy backend running on port 3000
+🌐 Accessible at http://localhost:3000/api/chat

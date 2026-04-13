@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capsy | AI Assistant for Pharmacy Students</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <div class="logo">
+            <img src="assets/capsy.svg" alt="Capsy Logo" class="logo-img" />
+            Capsy
+        </div>
+        <a class="brand-link" href="https://rxverse.in">by RxVerse</a>
+    </nav>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- Welcome bubble -->
+        <div class="chat-bubble" id="chatBubble">
+            Hey 👋 I'm Capsy from RxVerse. Looking for pharma internships, books, research papers or GPAT prep? Tap a
+            button below or ask me anything.
+        </div>
+
+        <!-- Response bubble (hidden initially) -->
+        <div class="chat-bubble response-bubble" id="responseBubble" style="display:none;"></div>
+
+        <!-- Quick action buttons -->
+        <div class="buttons-wrap">
+            <button class="chip" onclick="fillInput('Find Internships')">Find Internships</button>
+            <button class="chip" onclick="fillInput('Hospital Internships')">Hospital Internships</button>
+            <button class="chip" onclick="fillInput('Internships Near Me')">Internships Near Me</button>
+            <button class="chip" onclick="fillInput('Latest Pharma Jobs')">Latest Pharma Jobs</button>
+            <button class="chip" onclick="fillInput('Pharma Career Paths')">Pharma Career Paths</button>
+            <button class="chip" onclick="fillInput('Pharma Books')">Pharma Books</button>
+            <button class="chip" onclick="fillInput('Research Papers')">Research Papers</button>
+            <button class="chip" onclick="fillInput('GPAT Prep')">GPAT Prep</button>
+            <button class="chip" onclick="fillInput('GPAT Previous Papers')">GPAT Previous Papers</button>
+            <button class="chip" onclick="fillInput('PharmD Resources')">PharmD Resources</button>
+            <button class="chip" onclick="fillInput('BPharm Help')">BPharm Help</button>
+            <button class="chip" onclick="fillInput('Drug Information')">Drug Information</button>
+            <button class="chip" onclick="fillInput('Pharma Companies')">Pharma Companies</button>
+        </div>
+
+        <!-- Input row -->
+        <div class="input-row">
+            <input id="userInput" type="text" placeholder="Ask Capsy anything about pharmacy..." />
+            <button class="send-btn" onclick="handleSend()">Send</button>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="privacy.html">Privacy Policy</a> | <a href="legal.html">Legal</a><br />
+        Crafted with <span class="heart">❤️</span> by Ayush
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,2 @@
+◇ injected env (4) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Error: genAI.getGenerativeModel(...).listModels is not a function

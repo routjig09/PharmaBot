@@ -1,0 +1,3 @@
+﻿node works
+Γùç injected env (4) from .env // tip: Γîÿ enable debugging { debug: true }
+Γ£à Capsy backend running on port 3000

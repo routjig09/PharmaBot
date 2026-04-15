@@ -1,6 +1,6 @@
 // ─── Backend URL ─────────────────────────────────────────────────────────────
 // Relative path works whether running locally or deployed
-const API_ENDPOINT = '/api/chat';
+const API_ENDPOINT = 'http://localhost:3000/api/chat';
 // ─────────────────────────────────────────────────────────────────────────────
 
 // ─── Fill input when a quick button is clicked ────────────────────────────────
